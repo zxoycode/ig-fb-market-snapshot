@@ -53,8 +53,6 @@ button { font: inherit; color: inherit; }
   display: flex; align-items: center; gap: 10px; min-height: 56px; border-bottom: 1px solid var(--line);
 }
 .brand { height: 22px; width: auto; display: block; }
-.disclaimer { background: #222; color: #fff; font-size: 12px; line-height: 1.5; text-align: center; padding: 8px 16px; }
-.disclaimer b { color: #ffc24d; }
 body { margin: 0; }
 .top .spacer { flex: 1; }
 .proto { font-size: 11px; font-weight: 700; color: var(--muted); background: var(--sunk); border-radius: var(--pill); padding: 4px 10px; }
@@ -247,12 +245,11 @@ body { margin: 0; }
 <body>
 
 <div class="app" id="app">
-  <div class="disclaimer" role="note"><b>面試提案原型</b>｜非 Alibaba.com 官方頁面。所有數據皆為示意，填寫的內容只留在你的瀏覽器，不會傳送到任何地方。</div>
 
   <!-- 1. Landing -->
   <section class="screen" id="s-landing">
     <div class="top pad">
-      <img class="brand" src="https://s.alicdn.com/@logo/logo_en_light_horizontal_default_full.png" alt="Alibaba.com" height="22"><span class="spacer"></span><span class="proto">原型・示意資料</span>
+      <img class="brand" src="https://s.alicdn.com/@logo/logo_en_light_horizontal_default_full.png" alt="Alibaba.com" height="22"><span class="spacer"></span><span class="proto">提案原型・非官方頁面</span>
     </div>
     <div class="hero pad">
       <span class="eyebrow">台灣外銷企業專屬・免費</span>
@@ -290,6 +287,7 @@ body { margin: 0; }
         <div><i>3</i>填統編</div>
       </div>
       <p class="fine">統編只用來確認你是台灣企業，不會公開，也不會分享給第三方。</p>
+      <p class="fine">本頁為面試提案原型，非 Alibaba.com 官方頁面；數據皆為示意，填寫的內容不會傳送到任何地方。</p>
     </div>
     <div class="cta-bar pad">
       <button class="btn" type="button" data-go="quiz">免費取得市場快照</button>
